@@ -1,0 +1,584 @@
+[
+ {
+  "text": "0 · Start here",
+  "collapsed": false,
+  "items": [
+   {
+    "text": "How to use",
+    "link": "/start/"
+   },
+   {
+    "text": "Roadmap",
+    "link": "/start/roadmap"
+   },
+   {
+    "text": "Printing notes",
+    "link": "/start/printing"
+   }
+  ]
+ },
+ {
+  "text": "1 · JS foundations",
+  "collapsed": false,
+  "items": [
+   {
+    "text": "Closures",
+    "link": "/js/closures"
+   },
+   {
+    "text": "Event loop",
+    "link": "/js/event-loop"
+   },
+   {
+    "text": "Prototype & prototype chain",
+    "link": "/js/prototype"
+   },
+   {
+    "text": "__proto__ vs prototype",
+    "link": "/js/proto-vs-prototype"
+   },
+   {
+    "text": "Constructor functions",
+    "link": "/js/constructor-functions"
+   },
+   {
+    "text": "The this keyword",
+    "link": "/js/this"
+   },
+   {
+    "text": "call, apply, bind",
+    "link": "/js/call-apply-bind"
+   },
+   {
+    "text": "Classes internals & arrow vs normal",
+    "link": "/js/classes-internals"
+   },
+   {
+    "text": "Object creation & instanceof",
+    "link": "/js/object-creation"
+   },
+   {
+    "text": "Prototype pollution (security)",
+    "link": "/js/prototype-pollution"
+   },
+   {
+    "text": "JS revision & output practice",
+    "link": "/js/revision"
+   }
+  ]
+ },
+ {
+  "text": "2 · OOP",
+  "collapsed": false,
+  "items": [
+   {
+    "text": "What is OOP?",
+    "link": "/oop/what-is-oop"
+   },
+   {
+    "text": "Class, object, constructor, new",
+    "link": "/oop/class-and-object"
+   },
+   {
+    "text": "Static members",
+    "link": "/oop/static"
+   },
+   {
+    "text": "Getters & setters",
+    "link": "/oop/getters-setters"
+   },
+   {
+    "text": "The 4 pillars – overview",
+    "link": "/oop/four-pillars"
+   },
+   {
+    "text": "Encapsulation",
+    "link": "/oop/encapsulation"
+   },
+   {
+    "text": "Abstraction (abstract class & interface)",
+    "link": "/oop/abstraction"
+   },
+   {
+    "text": "Inheritance, super & mixins",
+    "link": "/oop/inheritance"
+   },
+   {
+    "text": "Polymorphism",
+    "link": "/oop/polymorphism"
+   },
+   {
+    "text": "Composition vs inheritance",
+    "link": "/oop/composition-vs-inheritance"
+   },
+   {
+    "text": "Association, aggregation, composition",
+    "link": "/oop/relationships"
+   },
+   {
+    "text": "Shallow vs deep copy",
+    "link": "/oop/shallow-vs-deep-copy"
+   },
+   {
+    "text": "Object cloning",
+    "link": "/oop/cloning"
+   },
+   {
+    "text": "Immutability",
+    "link": "/oop/immutability"
+   },
+   {
+    "text": "OOP revision & quiz",
+    "link": "/oop/revision"
+   }
+  ]
+ },
+ {
+  "text": "3 · TypeScript for LLD",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Why TypeScript for LLD",
+    "link": "/typescript/"
+   },
+   {
+    "text": "Types & inference",
+    "link": "/typescript/types"
+   },
+   {
+    "text": "Interfaces vs type aliases",
+    "link": "/typescript/interfaces-vs-types"
+   },
+   {
+    "text": "Generics",
+    "link": "/typescript/generics"
+   },
+   {
+    "text": "Enums & union literals",
+    "link": "/typescript/enums"
+   },
+   {
+    "text": "Access modifiers",
+    "link": "/typescript/access-modifiers"
+   },
+   {
+    "text": "Abstract classes",
+    "link": "/typescript/abstract-classes"
+   },
+   {
+    "text": "Utility types",
+    "link": "/typescript/utility-types"
+   }
+  ]
+ },
+ {
+  "text": "4 · Design principles",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "SOLID – overview",
+    "link": "/principles/solid"
+   },
+   {
+    "text": "S – Single Responsibility",
+    "link": "/principles/srp"
+   },
+   {
+    "text": "O – Open / Closed",
+    "link": "/principles/ocp"
+   },
+   {
+    "text": "L – Liskov Substitution",
+    "link": "/principles/lsp"
+   },
+   {
+    "text": "I – Interface Segregation",
+    "link": "/principles/isp"
+   },
+   {
+    "text": "D – Dependency Inversion",
+    "link": "/principles/dip"
+   },
+   {
+    "text": "All 5 together – Notification system",
+    "link": "/principles/solid-together"
+   },
+   {
+    "text": "Which principle is broken? + quiz",
+    "link": "/principles/solid-revision"
+   },
+   {
+    "text": "DRY, KISS, YAGNI",
+    "link": "/principles/dry-kiss-yagni"
+   },
+   {
+    "text": "Coupling & cohesion",
+    "link": "/principles/coupling-cohesion"
+   },
+   {
+    "text": "Dependency injection in depth",
+    "link": "/principles/dependency-injection"
+   },
+   {
+    "text": "Law of Demeter",
+    "link": "/principles/law-of-demeter"
+   },
+   {
+    "text": "Composition over inheritance – rules of thumb",
+    "link": "/principles/composition-rules"
+   }
+  ]
+ },
+ {
+  "text": "5 · UML",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "UML – class diagram basics",
+    "link": "/uml/"
+   },
+   {
+    "text": "Relationship arrows cheat sheet",
+    "link": "/uml/relationships"
+   },
+   {
+    "text": "Sequence diagrams",
+    "link": "/uml/sequence"
+   },
+   {
+    "text": "State diagrams",
+    "link": "/uml/state"
+   },
+   {
+    "text": "Drawing UML fast in interviews",
+    "link": "/uml/interview-drawing"
+   }
+  ]
+ },
+ {
+  "text": "6 · Design patterns",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Design patterns – overview",
+    "link": "/patterns/"
+   },
+   {
+    "text": "Creational",
+    "collapsed": false,
+    "items": [
+     {
+      "text": "Singleton",
+      "link": "/patterns/singleton"
+     },
+     {
+      "text": "Factory Method",
+      "link": "/patterns/factory-method"
+     },
+     {
+      "text": "Abstract Factory",
+      "link": "/patterns/abstract-factory"
+     },
+     {
+      "text": "Builder",
+      "link": "/patterns/builder"
+     },
+     {
+      "text": "Prototype",
+      "link": "/patterns/prototype"
+     }
+    ]
+   },
+   {
+    "text": "Structural",
+    "collapsed": true,
+    "items": [
+     {
+      "text": "Adapter",
+      "link": "/patterns/adapter"
+     },
+     {
+      "text": "Decorator",
+      "link": "/patterns/decorator"
+     },
+     {
+      "text": "Facade",
+      "link": "/patterns/facade"
+     },
+     {
+      "text": "Proxy",
+      "link": "/patterns/proxy"
+     },
+     {
+      "text": "Composite",
+      "link": "/patterns/composite"
+     },
+     {
+      "text": "Bridge",
+      "link": "/patterns/bridge"
+     },
+     {
+      "text": "Flyweight",
+      "link": "/patterns/flyweight"
+     }
+    ]
+   },
+   {
+    "text": "Behavioral",
+    "collapsed": true,
+    "items": [
+     {
+      "text": "Strategy",
+      "link": "/patterns/strategy"
+     },
+     {
+      "text": "Observer",
+      "link": "/patterns/observer"
+     },
+     {
+      "text": "State",
+      "link": "/patterns/state"
+     },
+     {
+      "text": "Command",
+      "link": "/patterns/command"
+     },
+     {
+      "text": "Chain of Responsibility",
+      "link": "/patterns/chain-of-responsibility"
+     },
+     {
+      "text": "Template Method",
+      "link": "/patterns/template-method"
+     },
+     {
+      "text": "Iterator",
+      "link": "/patterns/iterator"
+     },
+     {
+      "text": "Mediator",
+      "link": "/patterns/mediator"
+     },
+     {
+      "text": "Memento",
+      "link": "/patterns/memento"
+     },
+     {
+      "text": "Visitor",
+      "link": "/patterns/visitor"
+     },
+     {
+      "text": "Interpreter",
+      "link": "/patterns/interpreter"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "text": "7 · LLD essentials",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Enums & state machines",
+    "link": "/essentials/"
+   },
+   {
+    "text": "Error handling design",
+    "link": "/essentials/error-handling"
+   },
+   {
+    "text": "Concurrency in JS: races, locks, idempotency",
+    "link": "/essentials/concurrency"
+   },
+   {
+    "text": "Designing for testability",
+    "link": "/essentials/testability"
+   }
+  ]
+ },
+ {
+  "text": "8 · Interview method",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "The 6-step LLD framework",
+    "link": "/interview/"
+   },
+   {
+    "text": "What to say at each step",
+    "link": "/interview/what-to-say"
+   },
+   {
+    "text": "LLD interview checklist",
+    "link": "/interview/checklist"
+   },
+   {
+    "text": "Common mistakes",
+    "link": "/interview/mistakes"
+   }
+  ]
+ },
+ {
+  "text": "9 · LLD problems",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "LLD problems – overview",
+    "link": "/problems/"
+   },
+   {
+    "text": "Easy",
+    "collapsed": false,
+    "items": [
+     {
+      "text": "Parking Lot",
+      "link": "/problems/parking-lot"
+     },
+     {
+      "text": "LRU Cache",
+      "link": "/problems/lru-cache"
+     },
+     {
+      "text": "Tic-Tac-Toe",
+      "link": "/problems/tic-tac-toe"
+     },
+     {
+      "text": "Vending Machine",
+      "link": "/problems/vending-machine"
+     },
+     {
+      "text": "Logging Framework",
+      "link": "/problems/logger"
+     }
+    ]
+   },
+   {
+    "text": "Medium",
+    "collapsed": true,
+    "items": [
+     {
+      "text": "Elevator System",
+      "link": "/problems/elevator"
+     },
+     {
+      "text": "Splitwise (Expense Sharing)",
+      "link": "/problems/splitwise"
+     },
+     {
+      "text": "Library Management",
+      "link": "/problems/library"
+     },
+     {
+      "text": "Movie Ticket Booking (BookMyShow)",
+      "link": "/problems/bookmyshow"
+     },
+     {
+      "text": "ATM",
+      "link": "/problems/atm"
+     },
+     {
+      "text": "Rate Limiter",
+      "link": "/problems/rate-limiter"
+     },
+     {
+      "text": "Notification System",
+      "link": "/problems/notification-system"
+     }
+    ]
+   },
+   {
+    "text": "Hard",
+    "collapsed": true,
+    "items": [
+     {
+      "text": "Chess",
+      "link": "/problems/chess"
+     },
+     {
+      "text": "Ride Sharing (Uber)",
+      "link": "/problems/ride-sharing"
+     },
+     {
+      "text": "Food Delivery (Swiggy/Zomato)",
+      "link": "/problems/food-delivery"
+     },
+     {
+      "text": "Stock Exchange Order Book",
+      "link": "/problems/order-book"
+     },
+     {
+      "text": "In-memory File System",
+      "link": "/problems/file-system"
+     },
+     {
+      "text": "Pub-Sub / Message Queue (mini Kafka)",
+      "link": "/problems/pub-sub"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "text": "10 · Frontend LLD",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Frontend LLD – how it's different",
+    "link": "/frontend/"
+   },
+   {
+    "text": "Component library (Button, Tabs)",
+    "link": "/frontend/component-library"
+   },
+   {
+    "text": "Form builder (schema-driven)",
+    "link": "/frontend/form-builder"
+   },
+   {
+    "text": "Autocomplete / typeahead",
+    "link": "/frontend/autocomplete"
+   },
+   {
+    "text": "Infinite scroll / feed",
+    "link": "/frontend/infinite-scroll"
+   },
+   {
+    "text": "Undo / redo",
+    "link": "/frontend/undo-redo"
+   },
+   {
+    "text": "Modal manager",
+    "link": "/frontend/modal-manager"
+   }
+  ]
+ },
+ {
+  "text": "11 · Doubts bank",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "All silly doubts (searchable)",
+    "link": "/doubts/"
+   }
+  ]
+ },
+ {
+  "text": "12 · Revision",
+  "collapsed": true,
+  "items": [
+   {
+    "text": "Cheat sheet",
+    "link": "/revision/"
+   },
+   {
+    "text": "All flowcharts & diagrams",
+    "link": "/revision/flowcharts"
+   },
+   {
+    "text": "Printable PDFs",
+    "link": "/revision/pdfs"
+   }
+  ]
+ }
+]

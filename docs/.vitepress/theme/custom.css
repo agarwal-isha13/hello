@@ -1,0 +1,75 @@
+/* ---------- Colours ---------- */
+:root {
+  --study-scale: 1;
+  --vp-c-brand-1: #0a7d4f;
+  --vp-c-brand-2: #0e9660;
+  --vp-c-brand-3: #12a86c;
+  --vp-c-brand-soft: rgba(10, 125, 79, 0.12);
+}
+.dark {
+  --vp-c-brand-1: #3ad58e;
+  --vp-c-brand-2: #2bbf7c;
+  --vp-c-brand-3: #20a96b;
+}
+
+/* ---------- Readable text (font-size toggle scales this) ---------- */
+.vp-doc { font-size: calc(17px * var(--study-scale)); line-height: 1.75; }
+.vp-doc p, .vp-doc li { font-size: 1em; }
+.vp-doc h1 { font-size: 2.1em; line-height: 1.2; }
+.vp-doc h2 { font-size: 1.5em; margin-top: 2.2em; }
+.vp-doc h3 { font-size: 1.22em; }
+.vp-doc div[class*='language-'] code { font-size: 0.86em; line-height: 1.7; }
+.vp-doc :not(pre) > code { font-size: 0.9em; }
+.vp-doc table { font-size: 0.94em; }
+.vp-doc .lead { font-size: 1.08em; font-weight: 600; color: var(--vp-c-text-2); margin-top: -0.4em; }
+
+/* collapsible doubts / answers look like cards */
+.vp-doc .custom-block.details { border: 1.5px solid var(--vp-c-divider); background: var(--vp-c-bg-soft); }
+.vp-doc .custom-block.details summary { font-weight: 700; cursor: pointer; }
+
+/* ---------- Hand-drawn style diagrams used in SOLID pages ---------- */
+.vp-doc .diagram { border: 2px solid var(--vp-c-text-1); border-radius: 12px; padding: 18px; margin: 18px 0; text-align: center; }
+.vp-doc .diagram .row, .vp-doc .diagram .qrow { display: flex; gap: 12px; justify-content: center; align-items: center; flex-wrap: wrap; margin: 6px 0; }
+.vp-doc .diagram .qrow { justify-content: flex-start; }
+.vp-doc .diagram .qrow .bx.q { flex: 1 1 55%; }
+.vp-doc .diagram .bx { border: 2.5px solid var(--vp-c-text-1); border-radius: 10px; padding: 8px 12px; font-weight: 700; background: var(--vp-c-bg); min-width: 120px; }
+.vp-doc .diagram .bx small { font-weight: 500; font-size: 0.85em; }
+.vp-doc .diagram .bx.good { border-width: 4px; background: rgba(10, 125, 79, 0.12); }
+.vp-doc .diagram .bx.bad { border-style: double; border-width: 6px; background: rgba(220, 60, 60, 0.12); }
+.vp-doc .diagram .bx.iface { border-style: dashed; background: rgba(60, 110, 230, 0.1); }
+.vp-doc .diagram .bx.dashed { border-style: dotted; }
+.vp-doc .diagram .bx.q { background: rgba(240, 190, 30, 0.16); border-radius: 22px; }
+.vp-doc .diagram .arr, .vp-doc .diagram .down, .vp-doc .diagram .up { font-weight: 800; }
+.vp-doc .diagram .split { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+.vp-doc .diagram .cap { text-align: left; margin: 8px 0 4px; }
+.vp-doc .cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
+.vp-doc .card { border: 2.5px solid var(--vp-c-text-1); border-radius: 12px; padding: 12px 6px; text-align: center; font-size: 0.85em; line-height: 1.35; }
+.vp-doc .card b { display: block; font-size: 2.2em; line-height: 1.1; color: var(--vp-c-brand-1); }
+@media (max-width: 640px) { .vp-doc .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* mermaid diagrams centred and roomy */
+.vp-doc .mermaid { display: flex; justify-content: center; margin: 18px 0; }
+
+/* ---------- PRINT: large, black on white, no chrome ---------- */
+@media print {
+  @page { size: A4; margin: 14mm; }
+  .VPNav, .VPLocalNav, .VPSidebar, .VPDocAside, .VPDocFooter, .VPFooter, .print-bar, .VPSkipLink, .edit-info { display: none !important; }
+  .VPContent, .VPDoc, .VPDoc .container, .VPDoc .content, .VPDoc .content-container { padding: 0 !important; margin: 0 !important; max-width: none !important; }
+  :root, .dark { --vp-c-bg: #fff; --vp-c-bg-soft: #f4f4f4; --vp-c-text-1: #000; --vp-c-text-2: #111; --vp-code-block-bg: #f6f6f6; }
+  html, body, #app, .Layout, .VPContent, .VPDoc { height: auto !important; min-height: 0 !important; overflow: visible !important; display: block !important; }
+  body { background: #fff !important; color: #000 !important; }
+  .vp-doc .vp-code-group, .vp-doc div[class*='language-'] pre { overflow: visible !important; }
+  .vp-doc div[class*='language-'] pre { white-space: pre-wrap !important; }
+  .vp-doc { font-size: calc(15pt * var(--study-scale)); color: #000; }
+  .vp-doc h2 { border-left: 6px solid #000; padding-left: 10px; border-top: 0; page-break-after: avoid; }
+  .vp-doc h3 { page-break-after: avoid; }
+  .vp-doc div[class*='language-'] { border: 2px solid #000; background: #f6f6f6 !important; page-break-inside: avoid; }
+  .vp-doc div[class*='language-'] * { color: #000 !important; }
+  .vp-doc div[class*='language-'] code { font-size: 12pt; white-space: pre-wrap; }
+  .vp-doc div[class*='language-'] button.copy, .vp-doc div[class*='language-'] .lang { display: none; }
+  .vp-doc table, .vp-doc .diagram, .vp-doc .mermaid, .vp-doc .custom-block { page-break-inside: avoid; }
+  .vp-doc table th, .vp-doc table td { border: 1.5px solid #000 !important; color: #000; }
+  .vp-doc blockquote { border-left: 8px solid #000; color: #000; }
+  .vp-doc .custom-block.details { border: 2px solid #000; background: #fff; }
+  a { color: #000 !important; text-decoration: underline; }
+}
