@@ -4,11 +4,11 @@ import sidebar from './sidebar.json'
 
 // Repo name on GitHub. If your repo is called something else, change it here
 // (or set the BASE env variable). For a custom domain / username.github.io repo use '/'.
-const base = process.env.BASE ?? '/lld-handbook/'
+const base = process.env.BASE ?? '/hello/'
 
 export default withMermaid(
   defineConfig({
-    base,
+    base: '/hello/',
     lang: 'en-IN',
     title: 'LLD Handbook',
     description: 'Low-Level Design from zero to senior – JavaScript, OOP, SOLID, patterns, LLD problems. Simple English + Hinglish notes.',
